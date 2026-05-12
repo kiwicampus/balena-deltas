@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@balena/release-update": "^0.0.5",
+    "balena-sdk": "^20.2.2"
+  }
+}
